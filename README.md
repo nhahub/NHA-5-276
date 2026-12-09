@@ -4,6 +4,8 @@
 
 An end-to-end interactive Power BI business intelligence solution analyzing **31,653 UK passenger rail journeys** and **£703,219 in net revenue** (January – April 2024). The project investigates why **£38,702 (5.50%)** in refund leakage occurs despite strong overall punctuality (**86.82%**) and delivers targeted operational and commercial recommendations.
 
+<img width="1318" height="736" alt="British Railways Project Info Graphic" src="https://github.com/user-attachments/assets/585477b0-8fd2-4576-9ca9-4db16350d915" />
+
 ---
 
 ## 🎯 Project Overview
@@ -13,8 +15,6 @@ UK Trains maintains high operational reliability across its network, yet loses *
 1. **Revenue & Demand Dynamics:** How do ticket tiers (Advance, Off-Peak, Anytime) and monthly seasonality impact net revenue?
 2. **Reliability & Corridor Bottlenecks:** Which disruption causes, stations, and rail corridors drive disproportionate delays, cancellations, and refund payouts?
 3. **Passenger Segmentation & Growth Levers:** Where are the biggest opportunities to smooth peak commuter congestion and increase Railcard adoption?
-
-<img width="1318" height="736" alt="British Railways Project Info Graphic" src="https://github.com/user-attachments/assets/585477b0-8fd2-4576-9ca9-4db16350d915" />
 
 ---
 
