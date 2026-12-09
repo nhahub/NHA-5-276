@@ -14,6 +14,8 @@ UK Trains maintains high operational reliability across its network, yet loses *
 2. **Reliability & Corridor Bottlenecks:** Which disruption causes, stations, and rail corridors drive disproportionate delays, cancellations, and refund payouts?
 3. **Passenger Segmentation & Growth Levers:** Where are the biggest opportunities to smooth peak commuter congestion and increase Railcard adoption?
 
+<img width="1318" height="736" alt="British Railways Project Info Graphic" src="https://github.com/user-attachments/assets/585477b0-8fd2-4576-9ca9-4db16350d915" />
+
 ---
 
 ## 📊 Key Performance Indicators (KPIs)
